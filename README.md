@@ -7,6 +7,15 @@ Chat da **Twitch**, do **YouTube** e da **Kick**, com as doações do **Streamla
 ![Overlay na live: chat com alertas e doações à direita, mensagem fixada à esquerda](docs/prints/overlay.png)
 <sub>Overlay na live (fundo escuro só para o print: no OBS ele é transparente). Todas as mensagens são de exemplo.</sub>
 
+## Uso gratuito, venda proibida
+
+- ✅ **O uso é gratuito**, inclusive em lives monetizadas.
+- 🚫 **É proibido comercializar** o Impstudio × MULTICHAT: vender, alugar, cobrar pelo acesso ou colocar em produto pago.
+- 🚫 É proibido usar o nome, os logos ou o Jarvimp em outro produto, ou pedir dinheiro em nome do projeto.
+- ❤️ **Quer apoiar?** Todo apoio é opcional e deve ser feito somente pelo Apoia.se oficial do Impstudio: [apoia.se/manoimp](https://apoia.se/manoimp).
+
+As regras completas estão em [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
+
 ## O que ele faz
 
 - **Um chat só** para Twitch, YouTube e Kick (X em produção), com o ícone da plataforma, o nome da pessoa sempre em preto no amarelinho, as etiquetas MEMBRO, MOD e DONO, e os emotes de cada site.
@@ -21,7 +30,7 @@ Chat da **Twitch**, do **YouTube** e da **Kick**, com as doações do **Streamla
 - **Jarvimp, o bot do chat**: quem escreve "Jarvimp" no chat da Twitch recebe uma resposta. Ele diz se um comando existe e, no modo com IA, conversa com a voz do canal. Na tela, a lanterninha 3D entra acesa, responde num balão e dá tchau quando a conversa acaba. [Saiba mais](#jarvimp--o-bot-do-chat).
 - **Aparência do seu jeito**: paletas, cores, fontes, tamanhos, cantos e posição, com prévia ao vivo.
 - **Atualiza sozinho**: o ícone de atualizar pisca quando sai versão nova, e um clique instala.
-- **Vale um Café?**: um botão na doca abre as formas de apoiar o projeto.
+- **Vale um Café?**: um botão na doca abre o Apoia.se oficial do projeto.
 
 ## Telas
 
@@ -187,7 +196,7 @@ A audiência e o chat do X ainda estão sendo preparados. Na doca, a seção do 
 
 ## Vale um Café? (apoie o projeto)
 
-O **Impstudio × MULTICHAT** é gratuito. No topo da doca, o botão de **café** abre uma janelinha (que fecha no X) com as formas de apoiar: **Pix** (QR Code), **StreamLabs**, **PayPal**, **membro do canal no YouTube**, inscrição no YouTube e follow na Twitch. Apoiar não é obrigatório, e todo apoio volta para o projeto.
+O **Impstudio × MULTICHAT** é gratuito. No topo da doca, o botão de **café** abre uma janelinha (que fecha no X) com o link do **Apoia.se oficial do Impstudio**, o único lugar para apoiar com dinheiro, e os atalhos para se inscrever no YouTube e seguir na Twitch. Apoiar não é obrigatório, e todo apoio volta para o projeto.
 
 <img src="docs/prints/vale-um-cafe.png" alt="Janela Vale um Café?" width="320">
 
@@ -217,7 +226,10 @@ instalador/        instalador (Inno Setup)
 
 ## Licença
 
-GPL-2.0 (exigência dos plugins do OBS). O instalador inclui o Node.js (MIT, `NODE-LICENSE.txt`), o SDK oficial da Anthropic (`@anthropic-ai/sdk`, MIT), o three.js (MIT, usado na lanterninha 3D do Jarvimp) e as fontes League Gothic e Poppins (SIL Open Font License).
+- **Criações do Impstudio** (`servidor/`, telas, imagens, nomes, logos e Jarvimp): uso gratuito e venda proibida, conforme [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
+- **Plugin do OBS** (`src/`): usa a biblioteca do OBS Studio e segue a GNU GPL v2 ou posterior (ver [LICENSE](LICENSE)).
+
+O instalador inclui o Node.js (MIT, `NODE-LICENSE.txt`), o SDK oficial da Anthropic (`@anthropic-ai/sdk`, MIT), o three.js (MIT, usado na lanterninha 3D do Jarvimp) e as fontes League Gothic e Poppins (SIL Open Font License).
 
 ---
 
