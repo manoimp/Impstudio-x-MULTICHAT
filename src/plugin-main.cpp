@@ -46,6 +46,17 @@ OBS_MODULE_USE_DEFAULT_LOCALE(PLUGIN_NAME, "pt-BR")
 #define DOCA_ID "manoimp_multichat_doca"
 #define CREDITO "Desenvolvido pelo Impstudio através de codificação de IA"
 
+/* o crédito com o logo de membros do Mano Imp na frente, para os textos que aceitam imagem */
+static QString credito_com_logo()
+{
+	char *arq = obs_module_file("servidor/public/logo-membros.png");
+	const QString img = arq ? QStringLiteral("<img src='%1' width='20' height='24' style='vertical-align:middle'>&nbsp; ")
+					  .arg(QUrl::fromLocalFile(QString::fromUtf8(arq)).toString(QUrl::FullyEncoded))
+				: QString();
+	bfree(arq);
+	return img + QString::fromUtf8(CREDITO);
+}
+
 static QCef *g_cef = nullptr;
 static QPointer<QCefWidget> g_doca;
 
@@ -250,10 +261,10 @@ static void menu_sobre(void *)
 					     "StreamElements e LivePix num lugar só.<br><br>"
 					     "Doca: <b>Docas → Impstudio × MULTICHAT</b><br>"
 					     "Overlay: <b>Fontes → + → Impstudio × MULTICHAT (overlay)</b><br><br>"
-					     "<i>" CREDITO "</i><br>"
+					     "%2<br>"
 					     "<a href='https://github.com/manoimp/plugin-multichat-manoimp-stream'>"
 					     "github.com/manoimp/plugin-multichat-manoimp-stream</a>")
-				   .arg(QString::fromUtf8(PLUGIN_VERSION)));
+				   .arg(QString::fromUtf8(PLUGIN_VERSION), credito_com_logo()));
 }
 
 /* ------------------------------------------------------------------ fonte "Impstudio × MULTICHAT (overlay)"
@@ -355,7 +366,7 @@ static obs_properties_t *overlay_props(void *)
 	obs_properties_add_int(p, "largura", obs_module_text("Fonte.Largura"), 100, 7680, 10);
 	obs_properties_add_int(p, "altura", obs_module_text("Fonte.Altura"), 100, 4320, 10);
 	obs_properties_add_int(p, "sumir", obs_module_text("Fonte.Sumir"), 0, 600, 5);
-	obs_properties_add_text(p, "credito", CREDITO, OBS_TEXT_INFO);
+	obs_properties_add_text(p, "credito", credito_com_logo().toUtf8().constData(), OBS_TEXT_INFO);
 	return p;
 }
 

@@ -2,7 +2,7 @@
 
 Chat da **Twitch**, do **YouTube** e da **Kick**, com as doações do **Streamlabs**, do **StreamElements** e do **LivePix**, tudo num lugar só dentro do OBS. O plugin mostra alertas no chat, destaca quem marca o canal, fixa uma mensagem em destaque, mostra a audiência ao vivo e tem o **Jarvimp**, um bot que responde o chat, com a opção de conversar usando IA.
 
-> _Desenvolvido pelo Impstudio através de codificação de IA._
+<img src="docs/logo-membros.png" height="34" align="absmiddle" alt="Mano Imp">&nbsp; **Desenvolvido pelo Impstudio através de codificação de IA**
 
 ![Overlay na live: chat com alertas e doações à direita, mensagem fixada à esquerda](docs/prints/overlay.png)
 <sub>Overlay na live (fundo escuro só para o print: no OBS ele é transparente). Todas as mensagens são de exemplo.</sub>
@@ -221,4 +221,4 @@ GPL-2.0 (exigência dos plugins do OBS). O instalador inclui o Node.js (MIT, `NO
 
 ---
 
-**Impstudio** · _Desenvolvido pelo Impstudio através de codificação de IA._
+<img src="docs/logo-membros.png" height="28" align="absmiddle" alt="Mano Imp">&nbsp; Desenvolvido pelo Impstudio através de codificação de IA
