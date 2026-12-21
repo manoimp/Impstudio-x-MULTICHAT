@@ -18,7 +18,7 @@ As regras completas estão em [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
 
 ## O que ele faz
 
-- **Um chat só** para Twitch, YouTube e Kick (X em produção), com o ícone da plataforma, o nome da pessoa sempre em preto no amarelinho, as etiquetas MEMBRO, MOD e DONO (na Twitch, o membro aparece com o selo de sub do próprio canal), e os emotes de cada site.
+- **Um chat só** para Twitch, YouTube e Kick (X em produção), com o ícone da plataforma, o nome da pessoa sempre em preto no amarelinho, as etiquetas MEMBRO, MOD e DONO (na Twitch, o membro aparece com o selo de sub do próprio canal), e os emotes de cada site, inclusive os do **7TV** do canal (em qualquer plataforma).
 - **Alertas no meio do chat**: novo membro, sub presenteado, raid, bits, Super Chat, Kicks e doações, cada um com o valor e a mensagem.
 - **Fixar mensagem**: um clique na doca e ela aparece grande na live, com animação. **TIRAR** remove.
 - **Menções em destaque**: quem marca o canal (`@mano_imp`, `@manoimp` ou o @ de qualquer canal configurado) aparece em vermelho, com uma borda de neon acesa, no chat da live e na doca.
