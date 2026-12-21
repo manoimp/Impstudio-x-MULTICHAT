@@ -30,6 +30,8 @@ As regras completas estão em [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
 - **Jarvimp, o bot do chat**: quem escreve "Jarvimp" no chat da Twitch recebe uma resposta. Ele diz se um comando existe e, no modo com IA, conversa com a voz do canal. Na tela, a lanterninha 3D entra acesa, responde num balão e dá tchau quando a conversa acaba. [Saiba mais](#jarvimp--o-bot-do-chat).
 - **Aparência do seu jeito**: paletas, cores, fontes, tamanhos, cantos e posição, com prévia ao vivo.
 - **Atualiza sozinho**: o ícone de atualizar pisca quando sai versão nova, e um clique instala.
+- **Mandar mensagem**: escreva embaixo do chat e a mensagem sai com a sua conta na Twitch e na Kick ao mesmo tempo (engrenagem → Conexões → Mandar mensagens). O YouTube chega numa próxima atualização.
+- **Esconder o número de pessoas assistindo**: o olhinho na caixa AO VIVO AGORA.
 - **Vale um Café?**: um botão na doca abre o Apoia.se oficial do projeto.
 
 ## Telas
