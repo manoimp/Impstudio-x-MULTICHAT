@@ -28,7 +28,7 @@ Ela vale para o que foi criado pelo Impstudio: a pasta `servidor/` (servidor, do
 Ela **não** vale para:
 
 - a pasta `src/`, que usa a biblioteca do OBS Studio e segue a GNU GPL v2 ou posterior (arquivo `LICENSE`). Essa licença dá a qualquer pessoa os direitos descritos nela, e nada aqui os limita;
-- o Node.js, as fontes League Gothic e Poppins, o SDK da Anthropic, o three.js e qualquer outra peça de terceiros, que seguem as próprias licenças.
+- o Node.js, as fontes League Gothic e Poppins, o SDK da Anthropic e qualquer outra peça de terceiros, que seguem as próprias licenças.
 
 Vale a partir de 20/12/2026. Cópias obtidas antes continuam com os termos com que foram publicadas.
 

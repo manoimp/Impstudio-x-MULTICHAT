@@ -84,7 +84,7 @@ Quando alguém escreve **"Jarvimp"** no chat da Twitch (ex.: *"Jarvimp, tem !dis
    Para ele falar só de comandos, desligue **Respostas engraçadinhas**.
 6. **Modo Bot + IA** (opcional):
    - crie uma chave em **console.anthropic.com** → API Keys e coloque um **limite de gasto** em Billing;
-   - escolha o modelo: **Claude Opus 5.5** (padrão), **Sonnet 5.5** ou **Haiku 5.5** (mais barato);
+   - escolha o modelo: **Claude Opus 5.6** (padrão), **Sonnet 5.5** ou **Haiku 5.5** (mais barato);
    - se o modelo recusar uma resposta por segurança, a Anthropic tenta outro sozinha (server-side fallback).
 7. **Ligue o Jarvimp** e use **Testar** para ver uma resposta sem escrever no chat.
 
@@ -231,7 +231,7 @@ instalador/        instalador (Inno Setup)
 - **Criações do Impstudio** (`servidor/`, telas, imagens, nomes, logos e Jarvimp): uso gratuito e venda proibida, conforme [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
 - **Plugin do OBS** (`src/`): usa a biblioteca do OBS Studio e segue a GNU GPL v2 ou posterior (ver [LICENSE](LICENSE)).
 
-O instalador inclui o Node.js (MIT, `NODE-LICENSE.txt`), o SDK oficial da Anthropic (`@anthropic-ai/sdk`, MIT), o three.js (MIT, usado na lanterninha 3D do Jarvimp) e as fontes League Gothic e Poppins (SIL Open Font License).
+O instalador inclui o Node.js (MIT, `NODE-LICENSE.txt`), o SDK oficial da Anthropic (`@anthropic-ai/sdk`, MIT) e as fontes League Gothic e Poppins (SIL Open Font License).
 
 ---
 
