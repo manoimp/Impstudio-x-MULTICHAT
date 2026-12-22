@@ -1,4 +1,8 @@
+<img src="docs/icone.png" width="112" align="left" alt="Ícone do MULTICHAT">
+
 # Impstudio × MULTICHAT · plugin do OBS Studio
+
+<br clear="left">
 
 Chat da **Twitch**, do **YouTube** e da **Kick**, com as doações do **Streamlabs**, do **StreamElements** e do **LivePix**, tudo num lugar só dentro do OBS. O plugin mostra alertas no chat, destaca quem marca o canal, fixa uma mensagem em destaque, mostra a audiência ao vivo e tem o **Jarvimp**, um bot que responde o chat, com a opção de conversar usando IA.
 
@@ -154,7 +158,7 @@ flowchart LR
 
 ## Instalar
 
-1. Baixe o `Impstudio-MULTICHAT-<versão>-Instalador.exe` em [Releases](https://github.com/manoimp/plugin-multichat-manoimp-stream/releases).
+1. Baixe o **Impstudio x MULTICHAT.exe** em [Releases](https://github.com/manoimp/plugin-multichat-manoimp-stream/releases).
 2. Feche o OBS e rode o instalador. O Windows pede permissão de administrador, porque o plugin vai para `C:\ProgramData\obs-studio\plugins`.
 3. Abra o OBS:
    - **Docas → Impstudio × MULTICHAT**: o painel de controle.
