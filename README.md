@@ -215,27 +215,15 @@ Toda vez que o OBS abre (e a cada 6 horas), o plugin confere se há uma versão 
 
 **Publicar uma versão nova:** aumente `version` no `buildspec.json`, faça o commit e crie a tag com o mesmo número (`git tag v1.2.0 && git push origin v1.2.0`). O GitHub Actions compila e publica a Release com o instalador.
 
-## Desenvolvimento
+## Código
 
-```
-servidor/          servidor (Node) + doca e overlays em HTML
-  server.js        conectores, menções, audiência, atualização e API local
-  x.js             audiência e chat do X (em produção: desligado por LIGADO = false)
-  jarvimp.js       o bot do chat (comandos, login da Twitch, IA pelo SDK oficial da Anthropic)
-  papo.js          o repertório de respostas engraçadinhas do Jarvimp
-  public/          doca.html, overlay.html, contador.html, jarvimp.html, comum.js, a lanterninha 3D e fontes embutidas
-src/               plugin em C++ (liga o servidor, cria a doca, registra a fonte e o menu)
-instalador/        instalador (Inno Setup)
-.github/workflows  compilação no GitHub Actions
-```
+O código do Impstudio × MULTICHAT é **fechado**: a doca, os overlays, os conectores e o Jarvimp são criação do Impstudio e vão prontos dentro do instalador.
 
-- **Testar sem o OBS:** rode `servidor/Iniciar Multichat.bat` e abra `http://127.0.0.1:8815/doca`.
-- **Só mensagens de exemplo**, para testar o visual sem conectar em nada: `node servidor/server.js --demo`.
-- **Compilação:** roda no GitHub Actions, com base no [obs-plugintemplate](https://github.com/obsproject/obs-plugintemplate). Um push na `main` gera o instalador como artefato. Uma tag `v1.2.3` gera a Release.
+Este projeto público guarda a página, os instaladores e a parte que encaixa no OBS (`src/`, `cmake/` e `instalador/`), que usa a biblioteca do OBS Studio e segue a GNU GPL v2 ou posterior.
 
 ## Licença
 
-- **Criações do Impstudio** (`servidor/`, telas, imagens, nomes, logos e Jarvimp): uso gratuito, uso comercial não autorizado, conforme [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
+- **Criações do Impstudio** (servidor, telas, imagens, nomes, logos e Jarvimp): uso gratuito, uso comercial não autorizado, conforme [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
 - **Plugin do OBS** (`src/`): usa a biblioteca do OBS Studio e segue a GNU GPL v2 ou posterior (ver [LICENSE](LICENSE)).
 
 O instalador inclui o Node.js (MIT, `NODE-LICENSE.txt`), o SDK oficial da Anthropic (`@anthropic-ai/sdk`, MIT) e as fontes League Gothic e Poppins (SIL Open Font License).
