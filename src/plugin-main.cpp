@@ -262,8 +262,8 @@ static void menu_sobre(void *)
 					     "Doca: <b>Docas → Impstudio × MULTICHAT</b><br>"
 					     "Overlay: <b>Fontes → + → Impstudio × MULTICHAT (overlay)</b><br><br>"
 					     "%2<br>"
-					     "<a href='https://github.com/manoimp/plugin-multichat-manoimp-stream'>"
-					     "github.com/manoimp/plugin-multichat-manoimp-stream</a>")
+					     "<a href='https://github.com/manoimp/Impstudio-x-MULTICHAT'>"
+					     "github.com/manoimp/Impstudio-x-MULTICHAT</a>")
 				   .arg(QString::fromUtf8(PLUGIN_VERSION), credito_com_logo()));
 }
 

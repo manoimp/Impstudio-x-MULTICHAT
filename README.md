@@ -8,14 +8,17 @@ Chat da **Twitch**, do **YouTube** e da **Kick**, com as doações do **Streamla
 
 <img src="docs/logo-membros.png" height="34" align="absmiddle" alt="Mano Imp">&nbsp; **Desenvolvido pelo Impstudio através de codificação de IA**
 
+> **Uso comercial não autorizado, email de parcerias: contatomanoimp@gmail.com**
+
 ![Overlay na live: chat com alertas e doações à direita, mensagem fixada à esquerda](docs/prints/overlay.png)
 <sub>Overlay na live (fundo escuro só para o print: no OBS ele é transparente). Todas as mensagens são de exemplo.</sub>
 
-## Uso gratuito, venda proibida
+## Uso gratuito, uso comercial não autorizado
 
 - ✅ **O uso é gratuito**, inclusive em lives monetizadas.
-- 🚫 **É proibido comercializar** o Impstudio × MULTICHAT: vender, alugar, cobrar pelo acesso ou colocar em produto pago.
+- 🚫 **Uso comercial não autorizado.** É proibido comercializar o Impstudio × MULTICHAT: vender, alugar, cobrar pelo acesso ou colocar em produto pago.
 - 🚫 É proibido usar o nome, os logos ou o Jarvimp em outro produto, ou pedir dinheiro em nome do projeto.
+- 🤝 **Parcerias e autorizações:** [contatomanoimp@gmail.com](mailto:contatomanoimp@gmail.com)
 - ❤️ **Quer apoiar?** Todo apoio é opcional e deve ser feito somente pelo Apoia.se oficial do Impstudio: [apoia.se/manoimp](https://apoia.se/manoimp).
 
 As regras completas estão em [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
@@ -158,7 +161,7 @@ flowchart LR
 
 ## Instalar
 
-1. Baixe o **Impstudio x MULTICHAT.exe** em [Releases](https://github.com/manoimp/plugin-multichat-manoimp-stream/releases).
+1. Baixe o **Impstudio x MULTICHAT.exe** em [Releases](https://github.com/manoimp/Impstudio-x-MULTICHAT/releases).
 2. Feche o OBS e rode o instalador. O Windows pede permissão de administrador, porque o plugin vai para `C:\ProgramData\obs-studio\plugins`.
 3. Abra o OBS:
    - **Docas → Impstudio × MULTICHAT**: o painel de controle.
@@ -208,7 +211,7 @@ O **Impstudio × MULTICHAT** é gratuito. No topo da doca, o botão de **café**
 
 ## Atualizações
 
-Toda vez que o OBS abre (e a cada 6 horas), o plugin confere se há uma versão nova nas [Releases](https://github.com/manoimp/plugin-multichat-manoimp-stream/releases). Se houver, o **ícone de atualizar no topo da doca pisca**. Clique nele para ver as novidades e em **Atualizar agora**. O plugin baixa o instalador da Release, confere o SHA-256 publicado pelo GitHub e abre o instalador. O Windows pede permissão, o OBS fecha, o plugin é atualizado e, no final, o instalador oferece abrir o OBS de novo.
+Toda vez que o OBS abre (e a cada 6 horas), o plugin confere se há uma versão nova nas [Releases](https://github.com/manoimp/Impstudio-x-MULTICHAT/releases). Se houver, o **ícone de atualizar no topo da doca pisca**. Clique nele para ver as novidades e em **Atualizar agora**. O plugin baixa o instalador da Release, confere o SHA-256 publicado pelo GitHub e abre o instalador. O Windows pede permissão, o OBS fecha, o plugin é atualizado e, no final, o instalador oferece abrir o OBS de novo.
 
 **Publicar uma versão nova:** aumente `version` no `buildspec.json`, faça o commit e crie a tag com o mesmo número (`git tag v1.2.0 && git push origin v1.2.0`). O GitHub Actions compila e publica a Release com o instalador.
 
@@ -232,7 +235,7 @@ instalador/        instalador (Inno Setup)
 
 ## Licença
 
-- **Criações do Impstudio** (`servidor/`, telas, imagens, nomes, logos e Jarvimp): uso gratuito e venda proibida, conforme [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
+- **Criações do Impstudio** (`servidor/`, telas, imagens, nomes, logos e Jarvimp): uso gratuito, uso comercial não autorizado, conforme [LICENCA-DE-USO.md](LICENCA-DE-USO.md).
 - **Plugin do OBS** (`src/`): usa a biblioteca do OBS Studio e segue a GNU GPL v2 ou posterior (ver [LICENSE](LICENSE)).
 
 O instalador inclui o Node.js (MIT, `NODE-LICENSE.txt`), o SDK oficial da Anthropic (`@anthropic-ai/sdk`, MIT) e as fontes League Gothic e Poppins (SIL Open Font License).
